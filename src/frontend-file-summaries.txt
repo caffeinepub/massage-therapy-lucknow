@@ -1,0 +1,14 @@
+{
+  "frontend/src/App.tsx": "Main application component rendering all sections of the massage therapy website including the new BookingSection positioned between Benefits and Contact sections.",
+  "frontend/src/components/HeroSection.tsx": "Hero section component featuring a full-screen background image with overlay, main heading, service description, prominent call-to-action button with phone number 8077008364, and key service highlights.",
+  "frontend/src/components/ServicesSection.tsx": "Services section displaying four massage therapy types (Swedish, Deep Tissue, Sports, Relaxation) in a responsive card grid with icons and descriptions.",
+  "frontend/src/components/AboutSection.tsx": "About section showcasing therapist credentials with four key attributes (certified, passionate, safe, client-focused) and a personal philosophy statement emphasizing at-home service benefits.",
+  "frontend/src/components/BenefitsSection.tsx": "Benefits section highlighting four advantages of at-home massage therapy (comfort, flexibility, privacy, personalized service) with icons and detailed descriptions in an interactive card layout.",
+  "frontend/src/components/ContactSection.tsx": "Contact section with prominent phone number display (8077008364) as a clickable call button, service area information (Lucknow), and availability details in a centered card layout.",
+  "frontend/src/components/Footer.tsx": "Footer component with copyright notice and attribution link to caffeine.ai with proper UTM tracking parameters.",
+  "frontend/src/index.css": "Global styles with OKLCH color system using calming sage green and warm earth tones for both light and dark modes, creating a professional wellness aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration with custom earth-tone color palette, increased border radius for softer appearance, and custom font families for enhanced typography.",
+  "frontend/src/hooks/useQueries.ts": "Contains React Query mutation hook useCreateBooking that handles booking form submission to the backend, converting date/time to nanoseconds and managing mutation state.",
+  "frontend/src/components/BookingForm.tsx": "Comprehensive booking form component with validation using react-hook-form, featuring fields for client details, service selection, date/time picker, and success confirmation display with booking details.",
+  "frontend/src/components/BookingSection.tsx": "Section wrapper component that displays the booking form with introductory heading and explanatory text about the booking confirmation process."
+}

@@ -1,0 +1,105 @@
+{
+  "kind": "build_request",
+  "title": "Add online booking form for appointment scheduling",
+  "projectName": "Massage Therapy Lucknow",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "text": "Create a booking form section with fields for client name, phone number, preferred date and time, massage type selection (Swedish, Deep Tissue, Sports, Relaxation), duration selection (60/90/120 minutes), and optional message/special requests",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Yes please add"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes all required fields: name, phone, date, time, massage type, duration",
+        "Massage type dropdown includes all four service types from the services section",
+        "Duration selection offers standard session lengths",
+        "Optional message field allows clients to add special requests",
+        "Form validation ensures required fields are filled before submission"
+      ]
+    },
+    {
+      "id": "REQ-9",
+      "text": "Store booking submissions in the backend with a Motoko data structure containing client details, appointment datetime, selected service type, duration, and message",
+      "target": "backend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Yes please add"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Backend defines a Booking record type with all necessary fields",
+        "Backend implements a submitBooking function that stores booking data",
+        "Each booking is assigned a unique ID",
+        "Backend returns confirmation with booking ID upon successful submission"
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "text": "Implement form submission handler that sends booking data to the backend and displays confirmation message with booking details and next steps",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Yes please add"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form successfully submits data to backend",
+        "Success message displays booking confirmation with submitted details",
+        "Confirmation includes reminder that therapist will call to confirm appointment",
+        "Form resets after successful submission",
+        "Error handling displays appropriate message if submission fails"
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "text": "Add a BookingSection component between the BenefitsSection and ContactSection with a heading 'Book Your Appointment', introductory text about the booking process, and the booking form",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-5"
+        ],
+        "quotes": [
+          "Yes please add"
+        ]
+      },
+      "acceptanceCriteria": [
+        "BookingSection component is created and rendered in App.tsx",
+        "Section appears between Benefits and Contact sections",
+        "Section maintains consistent styling with other sections using earth tones",
+        "Introductory text explains that booking requests will be confirmed by phone",
+        "Section is responsive and works on mobile devices"
+      ]
+    }
+  ],
+  "constraints": [
+    "Maintain the existing calming earth tone design theme (sage green, warm beige, soft browns)",
+    "Keep the single-actor Motoko backend architecture",
+    "Do not modify immutable paths: useInternetIdentity.ts, useInternetIdentity.tsx, useActor.ts, main.tsx, components/ui/*",
+    "Use shadcn/ui components for form elements to maintain design consistency",
+    "Ensure booking form is fully responsive for mobile users"
+  ],
+  "nonGoals": [
+    "Real-time calendar integration or availability checking",
+    "Payment processing or online payment collection",
+    "Email notifications or SMS confirmations",
+    "Admin dashboard for managing bookings",
+    "Automated booking confirmations"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}

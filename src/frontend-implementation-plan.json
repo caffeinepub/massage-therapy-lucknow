@@ -1,0 +1,71 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "Add online booking form for appointment scheduling",
+  "requirements": [
+    {
+      "id": "REQ-8",
+      "summary": "Create a booking form component with fields for client name, phone, date/time, massage type, duration, and optional message",
+      "acceptanceCriteria": [
+        "Form includes all required fields: name, phone, date, time, massage type, duration",
+        "Massage type dropdown includes all four service types from the services section",
+        "Duration selection offers standard session lengths",
+        "Optional message field allows clients to add special requests",
+        "Form validation ensures required fields are filled before submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BookingForm.tsx",
+          "operation": "create",
+          "description": "Create a BookingForm component using shadcn/ui form components (Input, Select, Textarea, Button) with fields for clientName (text input), phone (tel input), date (date input), time (time input), serviceType (select with options: Swedish, Deep Tissue, Sports, Relaxation), duration (select with options: 60, 90, 120 minutes), and message (textarea). Implement form validation using react-hook-form to ensure required fields are filled. Style the form with earth tone theme using Tailwind classes. Include loading state during submission and disable submit button while submitting."
+        }
+      ]
+    },
+    {
+      "id": "REQ-10",
+      "summary": "Implement form submission handler that sends booking data to backend and displays confirmation with booking details",
+      "acceptanceCriteria": [
+        "Form successfully submits data to backend",
+        "Success message displays booking confirmation with submitted details",
+        "Confirmation includes reminder that therapist will call to confirm appointment",
+        "Form resets after successful submission",
+        "Error handling displays appropriate message if submission fails"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BookingForm.tsx",
+          "operation": "modify",
+          "description": "Add form submission handler that calls the backend createBooking function using the actor from useActor hook. Convert date and time inputs to Time (bigint nanoseconds) format for backend. On successful submission, display a success message showing the booking ID, submitted details (name, service type, date/time, duration), and a reminder that the therapist will call to confirm. Reset the form after successful submission. Implement error handling to catch submission failures and display an appropriate error message using a toast or alert component from shadcn/ui."
+        },
+        {
+          "path": "frontend/src/hooks/useQueries.ts",
+          "operation": "modify",
+          "description": "Add a custom mutation hook useCreateBooking that wraps the backend createBooking function using React Query's useMutation. Accept parameters for clientName, serviceType, dateTime, duration, and message. Return mutation function, loading state, error state, and success state for use in the BookingForm component."
+        }
+      ]
+    },
+    {
+      "id": "REQ-11",
+      "summary": "Add BookingSection component between BenefitsSection and ContactSection with heading, introductory text, and booking form",
+      "acceptanceCriteria": [
+        "BookingSection component is created and rendered in App.tsx",
+        "Section appears between Benefits and Contact sections",
+        "Section maintains consistent styling with other sections using earth tones",
+        "Introductory text explains that booking requests will be confirmed by phone",
+        "Section is responsive and works on mobile devices"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/BookingSection.tsx",
+          "operation": "create",
+          "description": "Create a BookingSection component with a section container matching the styling pattern of other sections (centered, padded, max-width). Include a heading 'Book Your Appointment' styled consistently with other section headings. Add introductory text explaining the booking process: 'Submit your appointment request below and we will call you to confirm your booking and answer any questions.' Import and render the BookingForm component. Use earth tone colors (sage green, warm beige) consistent with the existing theme. Ensure the section is fully responsive with proper spacing and layout for mobile devices using Tailwind responsive classes."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Import the BookingSection component and add it to the render tree between the BenefitsSection and ContactSection components. Maintain the existing component order: Hero, Services, About, Benefits, BookingSection (new), Contact, Footer. Ensure proper spacing between sections is maintained."
+        }
+      ]
+    }
+  ]
+}

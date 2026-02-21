@@ -1,0 +1,23 @@
+{
+  "backend/main.mo": "Motoko actor defining a Booking type and providing createBooking and getAllBookings functions to store and retrieve massage therapy appointment data.",
+  "feature_evidence.json": "Feature evidence report documenting three implemented features: booking form creation, form submission handler, and BookingSection component integration.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of all frontend files describing the massage therapy website's components, styling, and booking functionality.",
+  "frontend/index.css": "Tailwind CSS configuration with OKLCH color system defining light and dark mode color variables for a wellness-themed design.",
+  "frontend/index.html": "HTML entry point for the Massage Therapy Lucknow application with root div and module script reference.",
+  "frontend/src/App.tsx": "Main React component orchestrating the layout of all website sections including Hero, Services, About, Benefits, Booking, Contact, and Footer.",
+  "frontend/src/components/AboutSection.tsx": "Section component displaying therapist credentials with four key attributes and a personal philosophy statement about at-home massage benefits.",
+  "frontend/src/components/BenefitsSection.tsx": "Section component showcasing four benefits of at-home massage therapy with icons and hover effects in a responsive card grid.",
+  "frontend/src/components/BookingForm.tsx": "Comprehensive booking form with react-hook-form validation, date/time selection, service type and duration dropdowns, and success confirmation display with booking details.",
+  "frontend/src/components/BookingSection.tsx": "Wrapper component rendering the BookingForm with introductory heading, icon, and explanatory text about the booking confirmation process.",
+  "frontend/src/components/ContactSection.tsx": "Displays a contact section with a prominent phone number button (8077008364), service area (Lucknow), and availability information using Card components and Lucide icons.",
+  "frontend/src/components/Footer.tsx": "Renders a footer with copyright notice and a \"Built with caffeine.ai\" attribution link with UTM tracking parameters.",
+  "frontend/src/components/HeroSection.tsx": "Full-screen hero section featuring a background image, headline about professional massage therapy at home, call-to-action buttons (phone and view services), and key service highlights.",
+  "frontend/src/components/ServicesSection.tsx": "Displays a grid of four massage service cards (Swedish, Deep Tissue, Sports, Relaxation) with icons, titles, and descriptions.",
+  "frontend/src/hooks/useActor.ts": "React hook that creates and manages an ICP actor instance based on Internet Identity authentication state, invalidating dependent queries when the actor changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides Internet Identity authentication context and hooks for login/logout functionality using DFINITY's AuthClient with configurable options and identity management.",
+  "frontend/src/hooks/useQueries.ts": "Exports a React Query mutation hook (useCreateBooking) for creating booking records via the backend actor with automatic query invalidation.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables defining a sage green/earth tone color scheme for both light and dark modes.",
+  "frontend/src/main.tsx": "Application entry point that sets up React Query and Internet Identity providers, then renders the App component.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration file defining custom color schemes using OKLCH color space, extended theme settings including typography, container queries, animations, and custom font families (Inter and Lora).",
+  "project_state.json": "Project state file documenting a single-page massage therapy website for a Lucknow-based freelance therapist, tracking implemented features including hero section, services, about, contact, benefits sections, booking form, and design theme with earth tones."
+}

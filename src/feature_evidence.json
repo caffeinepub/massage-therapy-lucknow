@@ -1,0 +1,61 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-booking-form-section-with-fields-for-client-name-phone-number-preferred-date-and-time-massage-type-selection-swedish-deep-tissue-sports-relaxation-duration-selection-60-90-120-minutes-and-optional-message-special-requests",
+      "featureTitle": "Create a booking form section with fields for client name, phone number, preferred date and time, massage type selection (Swedish, Deep Tissue, Sports, Relaxation), duration selection (60/90/120 minutes), and optional message/special requests",
+      "files": [
+        "frontend/src/components/BookingForm.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-8"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-form-submission-handler-that-sends-booking-data-to-the-backend-and-displays-confirmation-message-with-booking-details-and-next-steps",
+      "featureTitle": "Implement form submission handler that sends booking data to the backend and displays confirmation message with booking details and next steps",
+      "files": [
+        "frontend/src/components/BookingForm.tsx",
+        "frontend/src/hooks/useQueries.ts"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-10"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-add-a-bookingsection-component-between-the-benefitssection-and-contactsection-with-a-heading-book-your-appointment-introductory-text-about-the-booking-process-and-the-booking-form",
+      "featureTitle": "Add a BookingSection component between the BenefitsSection and ContactSection with a heading 'Book Your Appointment', introductory text about the booking process, and the booking form",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/BookingSection.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-11"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "kind": "coverage_report",
+  "version": "1.0",
+  "generatedAt": "2026-02-19T09:06:48.732Z",
+  "sources": {
+    "buildRequest": true,
+    "implementationPlan": true
+  },
+  "requirements": {
+    "total": 4,
+    "implemented": 3,
+    "items": [
+      {
+        "id": "REQ-10",
+        "summary": "Implement form submission handler that sends booking data to the backend and displays confirmation message with booking details and next steps",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BookingForm.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BookingForm.tsx",
+          "frontend/src/hooks/useQueries.ts"
+        ]
+      },
+      {
+        "id": "REQ-11",
+        "summary": "Add a BookingSection component between the BenefitsSection and ContactSection with a heading 'Book Your Appointment', introductory text about the booking process, and the booking form",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BookingSection.tsx",
+          "frontend/src/App.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BookingSection.tsx",
+          "frontend/src/App.tsx"
+        ]
+      },
+      {
+        "id": "REQ-8",
+        "summary": "Create a booking form section with fields for client name, phone number, preferred date and time, massage type selection (Swedish, Deep Tissue, Sports, Relaxation), duration selection (60/90/120 minutes), and optional message/special requests",
+        "status": "implemented",
+        "plannedFiles": [
+          "frontend/src/components/BookingForm.tsx"
+        ],
+        "matchedFiles": [
+          "frontend/src/components/BookingForm.tsx"
+        ]
+      },
+      {
+        "id": "REQ-9",
+        "summary": "Store booking submissions in the backend with a Motoko data structure containing client details, appointment datetime, selected service type, duration, and message",
+        "status": "unknown",
+        "plannedFiles": [],
+        "matchedFiles": []
+      }
+    ]
+  },
+  "changedFiles": [
+    "backend/main.mo",
+    "build-request.json",
+    "build-template/README.md",
+    "feature_evidence.json",
+    "frontend-file-summaries.txt",
+    "frontend-implementation-plan.json",
+    "frontend/src/App.tsx",
+    "frontend/src/backend.d.ts",
+    "frontend/src/backend.ts",
+    "frontend/src/components/BookingForm.tsx",
+    "frontend/src/components/BookingSection.tsx",
+    "frontend/src/declarations/backend.did.d.ts",
+    "frontend/src/declarations/backend.did.js",
+    "frontend/src/hooks/useQueries.ts",
+    "project_state.json",
+    "scratch/component-selection.json",
+    "spec.md",
+    "spec_vs_diff_report.json"
+  ]
+}

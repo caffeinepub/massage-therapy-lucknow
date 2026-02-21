@@ -1,0 +1,121 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 5,
+  "summary": "Professional website for freelance massage therapy business in Lucknow",
+  "architectural_notes": [
+    "Single-page website for massage therapy service",
+    "Display business information: male therapist, at-home service in Lucknow",
+    "Contact information: 8077008364",
+    "Online booking form for client appointment scheduling"
+  ],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-create-a-hero-section-featuring-the-massage-therapy-service-with-a-professional-heading-brief-description-of-freelance-massage-therapy-services-provided-by-a-male-therapist-in-lucknow-and-prominent-display-of-contact-number-8077008364",
+      "title": "Create a hero section featuring the massage therapy service with a professional heading, brief description of freelance massage therapy services provided by a male therapist in Lucknow, and prominent display of contact number 8077008364",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-services-section-listing-different-massage-therapy-types-offered-e-g-swedish-massage-deep-tissue-sports-massage-relaxation-therapy-with-brief-descriptions-of-each-service",
+      "title": "Create a services section listing different massage therapy types offered (e.g., Swedish massage, deep tissue, sports massage, relaxation therapy) with brief descriptions of each service",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-about-section-describing-the-therapist-s-qualifications-experience-and-approach-to-massage-therapy-emphasizing-professionalism-and-at-home-service-convenience",
+      "title": "Create an about section describing the therapist's qualifications, experience, and approach to massage therapy, emphasizing professionalism and at-home service convenience",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-contact-section-with-the-phone-number-8077008364-displayed-prominently-including-a-click-to-call-button-for-mobile-users-and-mention-service-area-as-lucknow",
+      "title": "Create a contact section with the phone number 8077008364 displayed prominently, including a click-to-call button for mobile users, and mention service area as Lucknow",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-benefits-section-highlighting-advantages-of-at-home-massage-therapy-such-as-comfort-convenience-privacy-and-personalized-service",
+      "title": "Implement a benefits section highlighting advantages of at-home massage therapy such as comfort, convenience, privacy, and personalized service",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-apply-a-calming-professional-design-theme-suitable-for-a-wellness-massage-therapy-business-using-soothing-earth-tones-sage-green-warm-beige-soft-browns-with-clean-typography-and-ample-whitespace-to-convey-relaxation-and-trustworthiness",
+      "title": "Apply a calming, professional design theme suitable for a wellness/massage therapy business using soothing earth tones (sage green, warm beige, soft browns) with clean typography and ample whitespace to convey relaxation and trustworthiness",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-generated-images-as-static-assets-in-frontend-public-assets-generated-directory-including-hero-background-and-service-category-icons",
+      "title": "Render generated images as static assets in frontend/public/assets/generated directory including hero background and service category icons",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-booking-form-section-with-fields-for-client-name-phone-number-preferred-date-and-time-massage-type-selection-swedish-deep-tissue-sports-relaxation-duration-selection-60-90-120-minutes-and-optional-message-special-requests",
+      "title": "Create a booking form section with fields for client name, phone number, preferred date and time, massage type selection (Swedish, Deep Tissue, Sports, Relaxation), duration selection (60/90/120 minutes), and optional message/special requests",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-form-submission-handler-that-sends-booking-data-to-the-backend-and-displays-confirmation-message-with-booking-details-and-next-steps",
+      "title": "Implement form submission handler that sends booking data to the backend and displays confirmation message with booking details and next steps",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-bookingsection-component-between-the-benefitssection-and-contactsection-with-a-heading-book-your-appointment-introductory-text-about-the-booking-process-and-the-booking-form",
+      "title": "Add a BookingSection component between the BenefitsSection and ContactSection with a heading 'Book Your Appointment', introductory text about the booking process, and the booking form",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Create professional massage therapy website with business info and contact details",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Add online booking form for appointment scheduling",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "Store booking submissions in the backend with a Motoko data structure containing client details, appointment datetime, selected service type, duration, and message",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Massage Therapy Lucknow",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}
